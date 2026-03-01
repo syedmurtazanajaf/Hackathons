@@ -217,7 +217,7 @@ const Dashboard = () => {
           <div className="bg-white rounded-[3rem] shadow-2xl w-full max-w-md overflow-hidden animate-in zoom-in-95 duration-300">
             <div className="bg-blue-600 p-10 text-white text-center">
               <p className="text-[10px] font-black uppercase tracking-[0.3em] opacity-60 mb-2 italic">Official Appointment Pass</p>
-              <h3 className="text-3xl font-black italic tracking-tighter uppercase">A.F Clinic</h3>
+              <h3 className="text-3xl font-black italic tracking-tighter uppercase">Care Clinic</h3>
             </div>
             <div className="p-10 space-y-6">
               <div className="bg-slate-50 p-8 rounded-4xl border border-slate-100 space-y-4 shadow-inner font-bold uppercase italic">

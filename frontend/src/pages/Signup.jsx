@@ -41,7 +41,7 @@ const Signup = () => {
     <div className="min-h-screen flex items-center justify-center bg-slate-50 p-4 font-sans" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
       <div className="bg-white p-10 rounded-[2.5rem] shadow-[0_20px_50px_rgba(8,112,184,0.1)] w-full max-w-md border border-slate-100">
         <div className="text-center mb-10">
-          <h1 className="text-5xl font-black text-blue-600 tracking-tighter italic">A.F Clinic</h1>
+          <h1 className="text-5xl font-black text-blue-600 tracking-tighter italic">Care Clinic</h1>
           <p className="text-slate-400 mt-2 font-bold uppercase text-[10px] tracking-widest">Staff Registration Portal</p>
         </div>
 
